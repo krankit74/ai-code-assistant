@@ -187,7 +187,7 @@ explainBtn.addEventListener("click", async function () {
     console.log(code);
 
     const result = await fetch(
-      "https://ai-code-assistant-fxw0.onrender.com/api/explain",
+      "https://ai-code-assistant-backend.vercel.app/api/explain",
       {
         method: "POST",
 
@@ -260,7 +260,7 @@ debugBtn.addEventListener("click", async function () {
     console.log(code);
 
     const result = await fetch(
-      "https://ai-code-assistant-fxw0.onrender.com/api/debug",
+      "https://ai-code-assistant-backend.vercel.app/api/debug",
       {
         method: "POST",
 
@@ -321,7 +321,7 @@ optimizeBtn.addEventListener("click", async function () {
     console.log(code);
 
     const result = await fetch(
-      "https://ai-code-assistant-fxw0.onrender.com/api/optimize",
+      "https://ai-code-assistant-backend.vercel.app/api/optimize",
       {
         method: "POST",
 
@@ -589,7 +589,7 @@ if (saveResponseBtn) {
 
     try {
       const result = await fetch(
-        "https://ai-code-assistant-fxw0.onrender.com/api/saved-responses",
+        "https://ai-code-assistant-backend.vercel.app/api/saved-responses",
         {
           method: "POST",
           headers: {

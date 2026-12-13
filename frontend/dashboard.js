@@ -26,7 +26,7 @@ async function loadDashboard() {
 
   try {
     const result = await fetch(
-      "https://ai-code-assistant-fxw0.onrender.com/api/saved-responses",
+      "https://ai-code-assistant-backend.vercel.app/api/saved-responses",
       {
         method: "GET",
         headers: {
